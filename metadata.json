@@ -1,0 +1,8 @@
+{
+  "name": "Christmas Invitation Maker",
+  "description": "Customize event details, RSVP info, 5×7 card layout & themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
